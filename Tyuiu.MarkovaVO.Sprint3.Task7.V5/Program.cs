@@ -35,9 +35,16 @@ namespace Tyuiu.MarkovaVO.Sprint3.Task7.V5
 
             double[] res = ds.GetMassFunction(startValue, stopValue);
 
-            foreach (double value in res)
+            Console.WriteLine("------------------");
+            Console.WriteLine("|  X  |   F(X)   |");
+            Console.WriteLine("------------------");
+
+            for (int index = 0; index < res.Length; index++)
             {
-                Console.WriteLine(value);
+                int x = startValue + index;
+                double y = res[index];
+                Console.WriteLine($"| {x,2}  |  {y,6}  |");
+                Console.WriteLine("------------------");
             }
             Console.ReadKey();
         }
